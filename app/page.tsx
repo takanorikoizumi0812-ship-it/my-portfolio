@@ -30,7 +30,7 @@ export default function Home() {
     </h1>
           <p className="text-xl md:text-2xl font-medium max-w-xl leading-relaxed border-l-4 border-black pl-6">
             科学技術を起点に、<br />
-            研究・事業・政策をつなぐ。
+            研究・事業・政策をつなぐ。小泉剛愼
           </p>
           <p className="mt-4 text-gray-500 text-lg">研究で終わらせない。技術を、社会に実装するためのインテグレーション。</p>
         </div>
@@ -198,7 +198,7 @@ export default function Home() {
             <a href="mailto:contact@example.com" className="hover:underline">Contact</a>
           </div>
           <div className="text-xs text-gray-300 font-mono italic">
-            © 2026 TSUYOSHI KOIZUMI. ALL RIGHTS ARCHITECTED.
+            © 2026 TAKANORI KOIZUMI. ALL RIGHTS ARCHITECTED.
           </div>
         </div>
       </footer>
